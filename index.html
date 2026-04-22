@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary": "#ffffff",
+                      "tertiary-fixed-dim": "#aac7ff",
+                      "tertiary-fixed": "#d6e3ff",
+                      "on-primary-container": "#fffbff",
+                      "on-secondary-fixed-variant": "#554500",
+                      "on-tertiary-fixed": "#001b3e",
+                      "primary": "#bb0013",
+                      "surface": "#f9f9ff",
+                      "surface-tint": "#c00014",
+                      "outline-variant": "#e8bcb7",
+                      "primary-fixed": "#ffdad6",
+                      "on-background": "#111c2d",
+                      "on-primary-fixed": "#410002",
+                      "tertiary-container": "#5675aa",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#dfe8ff",
+                      "error": "#ba1a1a",
+                      "tertiary": "#3d5c8f",
+                      "outline": "#936e6a",
+                      "on-error-container": "#93000a",
+                      "secondary-container": "#fed400",
+                      "surface-container": "#e8eeff",
+                      "secondary": "#715d00",
+                      "on-surface": "#111c2d",
+                      "on-tertiary-fixed-variant": "#264779",
+                      "on-surface-variant": "#5e3f3c",
+                      "inverse-surface": "#273143",
+                      "on-tertiary-container": "#fefcff",
+                      "surface-bright": "#f9f9ff",
+                      "on-secondary-fixed": "#231b00",
+                      "inverse-on-surface": "#ecf0ff",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-fixed-dim": "#ebc300",
+                      "on-error": "#ffffff",
+                      "surface-container-low": "#f0f3ff",
+                      "inverse-primary": "#ffb4ab",
+                      "primary-container": "#e71520",
+                      "primary-fixed-dim": "#ffb4ab",
+                      "error-container": "#ffdad6",
+                      "on-primary-fixed-variant": "#93000d",
+                      "on-secondary-container": "#6f5c00",
+                      "surface-dim": "#d0daf2",
+                      "surface-container-highest": "#d9e3fb",
+                      "surface-variant": "#d9e3fb",
+                      "background": "#f9f9ff",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed": "#ffe177"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "32px",
+                      "gutter": "16px",
+                      "lg": "24px",
+                      "md": "16px",
+                      "base": "8px",
+                      "container-margin": "20px",
+                      "sm": "12px",
+                      "xs": "4px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "label-md": ["Plus Jakarta Sans"],
+                      "label-sm": ["Plus Jakarta Sans"],
+                      "h1": ["Plus Jakarta Sans"],
+                      "body-sm": ["Plus Jakarta Sans"],
+                      "h2": ["Plus Jakarta Sans"],
+                      "h3": ["Plus Jakarta Sans"],
+                      "body-md": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "h1": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "h2": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "h3": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800 shadow-sm dark:shadow-none">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="flight_takeoff">flight_takeoff</span>
+<h1 class="text-xl font-black text-red-600 dark:text-red-500 tracking-tighter font-['Plus_Jakarta_Sans']">Vietjet Air</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-50 dark:hover:bg-gray-800 transition-transform active:scale-95 duration-200">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="mt-20 px-container-margin">
+<!-- Welcome Section -->
+<section class="mb-lg">
+<p class="font-body-md text-on-surface-variant mb-xs">Good morning,</p>
+<h2 class="font-h1 text-primary">Welcome, Nguyen</h2>
+</section>
+<!-- Quick Actions Bento Grid -->
+<section class="grid grid-cols-2 gap-md mb-xl">
+<button class="col-span-1 flex flex-col items-start p-md bg-primary text-on-primary rounded-xl shadow-md transition-transform active:scale-95 duration-200">
+<span class="material-symbols-outlined mb-base" data-icon="how_to_reg">how_to_reg</span>
+<span class="font-label-md">Check-in</span>
+</button>
+<button class="col-span-1 flex flex-col items-start p-md bg-secondary-container text-on-secondary-container rounded-xl shadow-md transition-transform active:scale-95 duration-200">
+<span class="material-symbols-outlined mb-base" data-icon="query_stats">query_stats</span>
+<span class="font-label-md">Flight Status</span>
+</button>
+<button class="col-span-2 flex items-center justify-between p-md bg-white border border-outline-variant/30 rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] transition-transform active:scale-95 duration-200">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-red-50 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="support_agent">support_agent</span>
+</div>
+<span class="font-label-md">Live Support</span>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</button>
+</section>
+<!-- Upcoming Flight Card -->
+<section class="mb-xl">
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-h3 text-on-background">Your next flight</h3>
+<button class="text-primary font-label-sm">View details</button>
+</div>
+<div class="relative overflow-hidden bg-white border border-gray-100 rounded-xl shadow-[0_8px_24px_rgba(0,0,0,0.06)]">
+<!-- Card Header -->
+<div class="bg-primary px-md py-xs flex justify-between items-center">
+<span class="text-on-primary font-label-sm">VJ 124 • 15 Oct</span>
+<span class="bg-white/20 text-on-primary text-[10px] px-2 py-0.5 rounded-full backdrop-blur-md">ON TIME</span>
+</div>
+<div class="p-lg">
+<div class="flex justify-between items-center mb-lg">
+<div class="text-center">
+<h4 class="font-h2 text-on-background">SGN</h4>
+<p class="font-label-sm text-on-surface-variant">Ho Chi Minh</p>
+<p class="font-h3 text-primary mt-base">08:30</p>
+</div>
+<div class="flex flex-col items-center flex-1 px-md opacity-30">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="flight" style="font-variation-settings: 'FILL' 1;">flight</span>
+<div class="w-full border-t border-dashed border-primary mt-xs relative">
+<div class="absolute -top-1 left-0 w-2 h-2 rounded-full bg-primary"></div>
+<div class="absolute -top-1 right-0 w-2 h-2 rounded-full bg-primary"></div>
+</div>
+</div>
+<div class="text-center">
+<h4 class="font-h2 text-on-background">HAN</h4>
+<p class="font-label-sm text-on-surface-variant">Ha Noi</p>
+<p class="font-h3 text-primary mt-base">10:45</p>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-md pt-md border-t border-gray-50">
+<div>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-wider mb-xs">Gate</p>
+<p class="font-label-md">G-12</p>
+</div>
+<div>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-wider mb-xs">Seat</p>
+<p class="font-label-md">14A</p>
+</div>
+<div>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-wider mb-xs">Boarding</p>
+<p class="font-label-md">07:45</p>
+</div>
+</div>
+</div>
+<div class="h-2 w-full bg-secondary-container"></div>
+</div>
+</section>
+<!-- Travel Assistant / Support Topics -->
+<section class="mb-lg">
+<h3 class="font-h3 text-on-background mb-md">How can we help?</h3>
+<div class="grid grid-cols-2 gap-md">
+<div class="p-md bg-surface-container-low rounded-xl border border-outline-variant/10 flex flex-col gap-base">
+<span class="material-symbols-outlined text-primary" data-icon="luggage">luggage</span>
+<p class="font-label-md">Add Baggage</p>
+</div>
+<div class="p-md bg-surface-container-low rounded-xl border border-outline-variant/10 flex flex-col gap-base">
+<span class="material-symbols-outlined text-primary" data-icon="restaurant">restaurant</span>
+<p class="font-label-md">Pre-book Meal</p>
+</div>
+<div class="p-md bg-surface-container-low rounded-xl border border-outline-variant/10 flex flex-col gap-base">
+<span class="material-symbols-outlined text-primary" data-icon="chair">chair</span>
+<p class="font-label-md">Select Seat</p>
+</div>
+<div class="p-md bg-surface-container-low rounded-xl border border-outline-variant/10 flex flex-col gap-base">
+<span class="material-symbols-outlined text-primary" data-icon="published_with_changes">published_with_changes</span>
+<p class="font-label-md">Flight Change</p>
+</div>
+</div>
+</section>
+<!-- Promo Banner -->
+<section class="mb-gutter">
+<div class="relative h-32 rounded-2xl overflow-hidden shadow-lg">
+<img alt="Resort background" class="absolute inset-0 w-full h-full object-cover" data-alt="luxurious beach resort with infinity pool at sunset overlooking turquoise ocean with palm trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK1u-SbriINjxRQeSCi3nYFlgzd9KIn3tXm5_WB6jGlyM4p06ZxxZ7D3Yz-Ax6BotUXLPhhFqIvNJMERxEA11lux8mAmJ_ZpWFQ-BCI7yxWhL4Q0zGDhLqUpQsYyLaglWziczwOi2fIKCaFeFCqc3Eb5P2aJrHWS5t86LidbojWHh5rADqr8I6jiuiTx6VRwSkm_XaGqpMnYisd9gKLdyp6KBuq4hPPL8o1jlGGqFwPVJsh6SpFqNvv-qWVEv6MWaUvJ6DPkhGE2cp"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/80 to-transparent flex flex-col justify-center px-lg">
+<h4 class="text-white font-h3">Fly to Phu Quoc</h4>
+<p class="text-white/90 font-label-sm">Deals starting from $49</p>
+<button class="mt-base bg-secondary-container text-on-secondary-container w-fit px-md py-1 rounded-full font-label-sm">Book now</button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-white dark:bg-gray-900 border-t border-gray-100 dark:border-gray-800 shadow-[0_-4px_12px_rgba(0,0,0,0.05)] rounded-t-2xl">
+<a href="index.html" class="flex flex-col items-center justify-center text-red-600 dark:text-red-500 bg-red-50 dark:bg-red-900/20 rounded-xl px-3 py-1 active:scale-90 transition-all duration-150">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold">Home</span>
+</a>
+<a href="bookings.html" class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 px-3 py-1 hover:text-red-500 dark:hover:text-red-400 active:scale-90 transition-all duration-150">
+<span class="material-symbols-outlined" data-icon="confirmation_number">confirmation_number</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold">Bookings</span>
+</a>
+<a href="support.html" class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 px-3 py-1 hover:text-red-500 dark:hover:text-red-400 active:scale-90 transition-all duration-150">
+<span class="material-symbols-outlined" data-icon="support_agent">support_agent</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold">Support</span>
+</a>
+<a href="#" class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 px-3 py-1 hover:text-red-500 dark:hover:text-red-400 active:scale-90 transition-all duration-150">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold">Profile</span>
+</a>
+</nav>
+<!-- FAB for Support (Contextual for Home) -->
+<a href="chat.html" class="fixed bottom-24 right-5 w-14 h-14 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center active:scale-90 transition-all duration-150 z-40">
+<span class="material-symbols-outlined" data-icon="chat" style="font-variation-settings: 'FILL' 1;">chat</span>
+</a>
+</body></html>
